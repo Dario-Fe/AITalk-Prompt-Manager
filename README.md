@@ -26,7 +26,7 @@ Gestisci, organizza e copia i tuoi prompt per le chat AI — in un attimo.
 |:-:|---|---|
 | 📁 | **Cartelle** | Organizza i prompt per argomento o modello AI |
 | 🔍 | **Ricerca istantanea** | Filtra per titolo e contenuto mentre scrivi |
-| 📋 | **Copia rapida** | Un click e il prompt è nella clipboard |
+| 📋 | **Copia rapida** | Un clic e il prompt è negli appunti |
 | 💾 | **Backup** | Esporta e importa tutti i dati in JSON |
 | ⌨️ | **Scorciatoie** | `Ctrl+N` nuovo prompt · `Esc` chiude le finestre |
 | 📱 | **PWA** | Installabile come app nativa, funziona offline |
@@ -75,6 +75,6 @@ Nessuna dipendenza, nessun build: modifica `index.html` e ricarica la pagina.
 
 ## 👤 Autore
 
-Feito con ❤️ da **Dario Ferrero**
+Fatto con ❤️ da **Dario Ferrero**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Dario--Fe-181717?style=flat-square&logo=github)](https://github.com/Dario-Fe)
