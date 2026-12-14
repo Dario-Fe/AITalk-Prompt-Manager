@@ -5,6 +5,8 @@
 !manifest.json
 # Script di sviluppo locale (generazione icone) — non pubblicare
 make_icons.py
+# Memoria del progetto per assistenti AI — non pubblicare
+AGENTS.md
 
 # File temporanei / OS
 Thumbs.db
