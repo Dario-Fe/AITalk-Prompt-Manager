@@ -1,14 +1,14 @@
 // PromptUp - Service Worker (cache per uso offline)
-const CACHE_NAME = 'promptup-v1';
+const CACHE_NAME = 'promptup-v2';
 const ASSETS = [
     '/',
     '/index.html',
     '/manifest.json',
-    '/icon-48x48.png',
-    '/icon-64x64.png',
-    '/icon-128x128.png',
-    '/icon-256x256.png',
-    '/icon-512x512.png'
+    '/assets/icon-48x48.png',
+    '/assets/icon-64x64.png',
+    '/assets/icon-128x128.png',
+    '/assets/icon-256x256.png',
+    '/assets/icon-512x512.png'
 ];
 
 // Installazione: precache delle risorse principali

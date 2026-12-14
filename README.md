@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon-128x128.png" alt="PromptUp logo" width="96" height="96">
+<img src="assets/icon-128x128.png" alt="PromptUp logo" width="96" height="96">
 
 # PromptUp
 
