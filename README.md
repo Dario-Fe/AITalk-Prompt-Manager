@@ -8,7 +8,7 @@
 
 Gestisci, organizza e copia i tuoi prompt per le chat AI — in un attimo.
 
-[🚀 Prova l'app](https://github.com/Dario-Fe/AITalk-Prompt-Manager) · [📦 Segnala un problema](https://github.com/Dario-Fe/AITalk-Prompt-Manager/issues)
+[🚀 Prova l'app](https://prompt-up.netlify.app/) · [📦 Segnala un problema](https://github.com/Dario-Fe/AITalk-Prompt-Manager/issues)
 
 ![Static HTML](https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-8b5cf6?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installabile-a855f7?style=flat-square)
@@ -51,7 +51,7 @@ Tutti i dati sono salvati **esclusivamente nel browser del tuo dispositivo** (lo
 ## 🚀 Uso
 
 ### Online
-Visita la versione ospitata su Netlify *(link in arrivo dopo il deploy)* e installa l'app: compare l'icona di installazione nella barra del browser, oppure "Aggiungi alla schermata Home" su mobile.
+Visita **[prompt-up.netlify.app](https://prompt-up.netlify.app/)** e installa l'app: compare l'icona di installazione nella barra del browser (desktop) oppure "Aggiungi alla schermata Home" su mobile.
 
 ### In locale
 
