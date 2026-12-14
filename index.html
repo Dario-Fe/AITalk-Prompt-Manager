@@ -1202,6 +1202,15 @@
                 showToast('💡 Suggerimento: Crea prima alcune cartelle per organizzare i tuoi prompt!');
             }
         }, 1500);
+
+        // Registrazione service worker per uso offline (solo su HTTPS/localhost)
+        if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js').catch(err => {
+                    console.log('Service Worker non registrato:', err);
+                });
+            });
+        }
     </script>
 </body>
 </html>
