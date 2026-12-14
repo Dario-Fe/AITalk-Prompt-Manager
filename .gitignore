@@ -1,6 +1,8 @@
 # Backup e dati personali dell'utente — mai committare!
 # (il progetto è statico, non ha file .json di configurazione: ignorarli tutti è sicuro)
 *.json
+# Eccezione: il manifest PWA fa parte del progetto
+!manifest.json
 
 # File temporanei / OS
 Thumbs.db
