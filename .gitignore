@@ -1,6 +1,6 @@
 # Backup e dati personali dell'utente — mai committare!
-ai-prompts-backup-*.json
-*.backup.json
+# (il progetto è statico, non ha file .json di configurazione: ignorarli tutti è sicuro)
+*.json
 
 # File temporanei / OS
 Thumbs.db
