@@ -3,6 +3,8 @@
 *.json
 # Eccezione: il manifest PWA fa parte del progetto
 !manifest.json
+# Script di sviluppo locale (generazione icone) — non pubblicare
+make_icons.py
 
 # File temporanei / OS
 Thumbs.db
