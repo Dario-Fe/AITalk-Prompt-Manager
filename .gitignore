@@ -1,0 +1,7 @@
+# Backup e dati personali dell'utente — mai committare!
+ai-prompts-backup-*.json
+*.backup.json
+
+# File temporanei / OS
+Thumbs.db
+.DS_Store
